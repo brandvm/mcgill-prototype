@@ -36,6 +36,8 @@ export const GET: APIRoute = async ({ request }) => {
 };
 
 export const POST: APIRoute = async ({ request }) => {
+  const origin = request.headers.get("Origin");
+  if (origin && !ALLOWED_ORIGINS.includes(origin)) return json(request, { error: "Not allowed" }, 403);
   const raw = await request.text();
   if (raw.length > MAX_BYTES) return json(request, { error: "Too large" }, 413);
   let p: Record<string, unknown>;
