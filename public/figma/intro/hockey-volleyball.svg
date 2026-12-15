@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="681.98" height="465.5" viewBox="784.944 487.968 681.984 465.504" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="hockey-stick">
+<path d="M1446.77 699.06 L1457.23 704.94 L1343.23 907.94 L1332.77 902.06 Z M1332.77 902.06 L1318 918 L1262 922 C1249 923 1247 942 1262 943 L1320 941 C1342 940 1348 925 1343.23 907.94 Z" transform="translate(6 4)" fill="#5F616E" opacity="0.4"/>
+<path d="M1446.77 699.06 L1457.23 704.94 L1343.23 907.94 L1332.77 902.06 Z" fill="white"/>
+<path d="M1431.87 757.45 L1352.07 899.55 L1346.84 896.61 L1426.64 754.51 Z" fill="#ECBB31"/>
+<path d="M1332.77 902.06 L1318 918 L1262 922 C1249 923 1247 942 1262 943 L1320 941 C1342 940 1348 925 1343.23 907.94 Z" fill="white"/>
+<path d="M1300 921 L1262 922 C1249 923 1247 942 1262 943 L1300 941.5 Z" fill="#1C3453"/>
+<path d="M1446.77 699.06 L1457.23 704.94 L1438.99 737.42 L1428.53 731.54 Z" fill="#E0201D"/>
+<path d="M1442.21 707.18 L1452.67 713.06 M1437.65 715.3 L1448.11 721.18 M1433.09 723.42 L1443.55 729.3" stroke="#1C3453" stroke-width="1.2"/>
+<path d="M1446.77 699.06 L1457.23 704.94 L1343.23 907.94 L1332.77 902.06 Z" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1332.77 902.06 L1318 918 L1262 922 C1249 923 1247 942 1262 943 L1320 941 C1342 940 1348 925 1343.23 907.94 Z" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="volleyball">
+<circle cx="1330.44" cy="770.44" r="68" fill="#5F616E" opacity="0.4"/>
+<circle cx="1325" cy="765" r="68" fill="white"/>
+<clipPath id="vb-br"><circle cx="1325" cy="765" r="68"/></clipPath>
+<g clip-path="url(#vb-br)"><path d="M1287.6 708.56 C1311.4 727.6 1328.4 751.4 1319.56 774.52 L1299.16 789.48 C1304.6 768.4 1287.6 744.6 1263.8 736.44 L1243.4 683.4 Z" fill="#ECBB31"/><path d="M1392.58 760.83 C1364.19 771.92 1335.08 774.74 1319.48 755.53 L1316.72 730.38 C1332.26 745.63 1361.37 742.81 1380.33 726.28 L1436.47 735.13 Z" fill="#E0201D"/></g>
+<path d="M1325 765 C1346.76 744.6 1353.56 716.04 1338.6 698.36" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1287.6 708.56 C1311.4 727.6 1328.4 751.4 1319.56 774.52" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1263.8 736.44 C1287.6 744.6 1304.6 768.4 1299.16 789.48" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1325 765 C1331.79 794.04 1353.12 814.21 1375.91 810.1" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1392.58 760.83 C1364.19 771.92 1335.08 774.74 1319.48 755.53" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1380.33 726.28 C1361.37 742.81 1332.26 745.63 1316.72 730.38" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1325 765 C1296.45 756.36 1268.32 764.75 1260.49 786.54" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1294.82 825.61 C1299.41 795.48 1311.52 768.86 1335.96 764.95" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M1330.87 832.28 C1326.03 807.59 1338.14 780.97 1359.12 775.14" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1325" cy="765" r="68" stroke="#1C3453" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
